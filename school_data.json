@@ -1,0 +1,187 @@
+{
+    "students": [
+        {
+            "id": "202601",
+            "name": "Fritz Hardy",
+            "grade": "12",
+            "dob": "2004-07-13",
+            "gender": "M",
+            "phone": "0880153216"
+        },
+        {
+            "id": "202602",
+            "name": "Princess Reeves",
+            "grade": "Grade 11",
+            "dob": "2005-03-22",
+            "gender": "F",
+            "phone": "0776543210"
+        },
+        {
+            "id": "202603",
+            "name": "Emmanuel Kollie",
+            "grade": "Grade 12",
+            "dob": "2003-11-05",
+            "gender": "M",
+            "phone": "0886123456"
+        },
+        {
+            "id": "202604",
+            "name": "Blessing Sherman",
+            "grade": "Grade 10",
+            "dob": "2006-09-14",
+            "gender": "F",
+            "phone": "0770987654"
+        },
+        {
+            "id": "202605",
+            "name": "Kaibeh Jallah",
+            "grade": "11",
+            "dob": "2006-07-13",
+            "gender": "F",
+            "phone": "0880153216"
+        },
+        {
+            "id": "202608",
+            "name": "Tarnia Sumo",
+            "grade": "11",
+            "dob": "2006-08-29",
+            "gender": "F",
+            "phone": "0775443066"
+        }
+    ],
+    "teachers": [
+        {
+            "id": "1001",
+            "name": "Alex Johnson",
+            "qualification": "B.Sc. Mathematics",
+            "subject": "Algebra",
+            "phone": "0770123456",
+            "grade": "Grade 11"
+        },
+        {
+            "id": "1002",
+            "name": "Sarah Konneh",
+            "qualification": "M.Sc. English",
+            "subject": "Literature",
+            "phone": "0888334455",
+            "grade": "Grade 12"
+        },
+        {
+            "id": "1003",
+            "name": "David Mensah",
+            "qualification": "B.Sc. Physics",
+            "subject": "General Science",
+            "phone": "0775221100",
+            "grade": "Grade 10"
+        }
+    ],
+    "subjects": [
+        {
+            "code": "MATH101",
+            "name": "Algebra",
+            "grade": "Grade 11"
+        },
+        {
+            "code": "ENGL202",
+            "name": "Literature",
+            "grade": "Grade 12"
+        },
+        {
+            "code": "SCI303",
+            "name": "General Science",
+            "grade": "Grade 10"
+        },
+        {
+            "code": "Info101",
+            "name": "introduction to computer",
+            "grade": "grade 5"
+        }
+    ],
+    "grades": [
+        "Grade 10",
+        "Grade 11",
+        "Grade 12",
+        "grade 8"
+    ],
+    "enrollments": [
+        {
+            "student_id": "202601",
+            "semester": "First Semester",
+            "grade": "Grade 11"
+        },
+        {
+            "student_id": "202602",
+            "semester": "First Semester",
+            "grade": "Grade 11"
+        },
+        {
+            "student_id": "202603",
+            "semester": "First Semester",
+            "grade": "Grade 12"
+        },
+        {
+            "student_id": "202604",
+            "semester": "First Semester",
+            "grade": "Grade 10"
+        },
+        {
+            "student_id": "202605",
+            "semester": "First Semester",
+            "grade": "Grade 12"
+        },
+        {
+            "student_id": "202601",
+            "semester": "0",
+            "grade": "Grade 10"
+        },
+        {
+            "student_id": "202601",
+            "semester": "Second Semester",
+            "grade": "Grade 7"
+        }
+    ],
+    "scores": [
+        {
+            "student_id": "202601",
+            "teacher_id": "1001",
+            "subject": "Algebra",
+            "semester": "First Semester",
+            "score": 99.0
+        },
+        {
+            "student_id": "202601",
+            "teacher_id": "1003",
+            "subject": "General Science",
+            "semester": "First Semester",
+            "score": 88.5
+        },
+        {
+            "student_id": "202602",
+            "teacher_id": "1001",
+            "subject": "Algebra",
+            "semester": "First Semester",
+            "score": 91.0
+        },
+        {
+            "student_id": "202603",
+            "teacher_id": "1002",
+            "subject": "Literature",
+            "semester": "First Semester",
+            "score": 85.0
+        },
+        {
+            "student_id": "202604",
+            "teacher_id": "1003",
+            "subject": "General Science",
+            "semester": "First Semester",
+            "score": 79.5
+        },
+        {
+            "student_id": "202605",
+            "teacher_id": "1002",
+            "subject": "Literature",
+            "semester": "First Semester",
+            "score": 94.0
+        }
+    ]
+}
